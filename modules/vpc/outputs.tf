@@ -16,6 +16,15 @@ output "private_subnet_ids" {
   value       = [aws_subnet.private_subnet_1a.id, aws_subnet.private_subnet_1b.id]
 }
 
+
+output "private_database_subnet_ids" {
+  description = "The IDs of the private database subnets"
+  value       = [aws_subnet.private_database_subnet_1a.id, aws_subnet.private_database_subnet_1b.id]
+  
+}
+
+
+
 # Output the Internet Gateway ID
 output "internet_gateway_id" {
   description = "The ID of the Internet Gateway"
