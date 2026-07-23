@@ -19,7 +19,7 @@ output "private_subnet_ids" {
 output "private_database_subnet_ids" {
   description = "The IDs of the private database subnets"
   value       = module.vpc.private_database_subnet_ids
-  
+
 }
 
 
