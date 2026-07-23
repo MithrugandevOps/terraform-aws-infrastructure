@@ -66,7 +66,7 @@ resource "aws_subnet" "private_database_subnet_1b" {
   availability_zone = var.az_1b
 
   tags = {
-    Name = "Terraform_Private_Database_subnet_1a"
+    Name = "Terraform_Private_Database_subnet_1b"
   }
 }
 
