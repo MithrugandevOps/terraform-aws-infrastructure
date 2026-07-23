@@ -1,5 +1,5 @@
 module "vpc" {
-    source = "../../modules/vpc"
+    source = "../../../modules/vpc"
     
     vpc_cidr_block  = "10.0.0.0/16"
     public_subnet_1a_cidr_block = "10.0.1.0/24"
