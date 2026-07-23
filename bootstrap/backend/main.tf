@@ -1,6 +1,6 @@
 # Create an S3 bucket for storing Terraform state files
 resource "aws_s3_bucket" "terraform_state" {
-  bucket = "Mithru_terraform_state_bucket"
+  bucket = "mithru-terraform-state-bucket"
 
   # Prevent accidental deletion of the bucket
   lifecycle {
